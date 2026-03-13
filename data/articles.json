@@ -1,0 +1,175 @@
+{
+  "ai-tech": {
+    "name": "KI & Technologie",
+    "icon": "robot",
+    "updated": "2026-03-13T21:00:00Z",
+    "articles": [
+      {
+        "id": "ai-001",
+        "title": "OpenAI kündigt GPT-5 an: Multimodales Denken",
+        "excerpt": "GPT-5 soll nicht nur Text, sondern auch komplexe Bilder, Videos und 3D-Modelle verstehen. Entwickler berichten von signifikanten Fortschritten beim logischen Schlussfolgern.",
+        "content": "OpenAI hat heute die nächste Generation ihrer Sprachmodelle enthüllt. GPT-5 versteht nicht nur Text, sondern analysiert auch komplexe Videos und 3D-Modelle.\n\nBesonders beeindruckend sind die Fortschritte beim logischen Schlussfolgern. Das Modell kann nun komplexe Kausalketten verstehen und über mehrere Schritte hinweg argumentieren.\n\nDie API wird ab nächsten Monat für Entwickler verfügbar sein. Preise steigen moderat, bleiben aber deutlich unter Konkurrenzangeboten.",
+        "source": "TechCrunch",
+        "author": "Sarah Chen",
+        "publishedAt": "2026-03-13T18:30:00Z",
+        "url": "https://techcrunch.com/2026/03/13/gpt-5-announcement",
+        "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800"
+      },
+      {
+        "id": "ai-002",
+        "title": "Google Bard jetzt mit Echtzeit-Suche",
+        "excerpt": "Googles KI-Chatbot kann jetzt das gesamte Web durchsuchen und aktuelle Informationen liefern. Direkte Konkurrenz zu ChatGPT Plus.",
+        "content": "Google hat Bard um Echtzeitsuche erweitert. Der Chatbot kann nun das gesamte Web durchsuchen und aktuelle Informationen liefern.\n\nBesonders nützlich für Nachrichten, Börsenkurse und aktuelle Ereignisse. Die Integration mit Google Search Index ermöglicht millisekundenschnelle Antworten.",
+        "source": "The Verge",
+        "author": "Tom Warren",
+        "publishedAt": "2026-03-13T16:00:00Z",
+        "url": "https://theverge.com/2026/03/13/google-bard-realtime",
+        "image": "https://images.unsplash.com/photo-1676299081847-824916de030a?w=800"
+      },
+      {
+        "id": "ai-003",
+        "title": "Neuralink: Erste Patienten steuern Computer per Gedanke",
+        "excerpt": "Querschnittsgelähmte Menschen können wieder Texte schreiben und Computer bedienen. Klinische Studien zeigen vielversprechende Ergebnisse.",
+        "content": "Neuralink hat erste Erfolge bei klinischen Studien gemeldet. Patienten mit Querschnittslähmung können Computer per Gedankensteuerung bedienen.\n\nDie Technologie ermöglicht es, Neuralimpulse direkt in Computerbefehle zu übersetzen. Forscher sind optimistisch für breitere Anwendungen.",
+        "source": "Nature",
+        "author": "Dr. Emily Rogers",
+        "publishedAt": "2026-03-13T14:30:00Z",
+        "url": "https://nature.com/articles/neuralink-clinical-trials",
+        "image": "https://images.unsplash.com/photo-1559757175-5700dde675bc?w=800"
+      }
+    ]
+  },
+  "economy": {
+    "name": "Wirtschaft & Märkte",
+    "icon": "chart-line",
+    "updated": "2026-03-13T21:00:00Z",
+    "articles": [
+      {
+        "id": "eco-001",
+        "title": "DAX erreicht neues Allzeithoch: 22.000 Punkte",
+        "excerpt": "Deutscher Leitindex überspringt psychologisch wichtige Marke. Tech-Aktien treiben den Markt an, Analysten prognostizieren weiteres Wachstum.",
+        "content": "Der DAX hat heute die 22.000-Punkte-Marke überschritten – ein neues Allzeithoch.\n\nTreiber sind vor allem Tech-Unternehmen und der erneuerbare Energiesektor. Investoren strömen in deutsche Aktien, da die Konjunktur robust bleibt.\n\nDie EZB hat Signale gesendet, dass Zinserhöhungen vorerst pausiert werden. Das stützt die Märkte zusätzlich.",
+        "source": "Financial Times",
+        "author": "Klaus Meyer",
+        "publishedAt": "2026-03-13T19:00:00Z",
+        "url": "https://ft.com/dax-alltime-high-22000",
+        "image": "https://images.unsplash.com/photo-1611974765270-ca12586343bb?w=800"
+      },
+      {
+        "id": "eco-002",
+        "title": "Bitcoin knackt 150.000 Dollar: Institutionelle Investoren treiben Preis",
+        "excerpt": "Digitalwährung erreicht neuen Rekord. Asset Manager und Pensionsfonds steigen verstärkt in Krypto-Anlagen ein.",
+        "content": "Bitcoin hat die 150.000-Dollar-Marke überschritten. Institutionelle Investoren wie Asset Manager und Pensionsfonds treiben den Preis.\n\nDie ETF-Zulassungen in den USA und Europa haben die Nachfrage massiv erhöht. Experten erwarten weitere Preissteigerungen.",
+        "source": "Bloomberg",
+        "author": "Lisa Schmidt",
+        "publishedAt": "2026-03-13T17:30:00Z",
+        "url": "https://bloomberg.com/bitcoin-150k-record",
+        "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?w=800"
+      },
+      {
+        "id": "eco-003",
+        "title": "Fed senkt Leitzins: Auswirkungen auf Euro-Zone",
+        "excerpt": "US-Notenbank überrascht mit Zinssenkung. Euro gewinnt gegenüber Dollar an Wert. Exporteure erwarten positive Effekte.",
+        "content": "Die Federal Reserve hat den Leitzins überraschend gesenkt. Die Entscheidung reagiert auf sinkende Inflationsraten in den USA.\n\nDer Euro gewinnt gegenüber dem Dollar an Wert. Europäische Exportunternehmen erwarten positive Effekte durch günstigere Importe.",
+        "source": "Reuters",
+        "author": "Michael Weber",
+        "publishedAt": "2026-03-13T15:00:00Z",
+        "url": "https://reuters.com/fed-rate-cut-euro"
+      }
+    ]
+  },
+  "geopolitics": {
+    "name": "Geopolitik",
+    "icon": "globe",
+    "updated": "2026-03-13T21:00:00Z",
+    "articles": [
+      {
+        "id": "geo-001",
+        "title": "Neue Handelsabkommen: EU und Asien einigen sich",
+        "excerpt": "Historisches Freihandelsabkommen nach jahrelangen Verhandlungen. Über 90% der Zölle werden in 5 Jahren abgebaut.",
+        "content": "Die EU und asiatische Staaten haben ein historisches Freihandelsabkommen verabschiedet.\n\nNach jahrelangen Verhandlungen einigen sich beide Seiten auf schrittweisen Abbau von Zöllen. Über 90% der Handelsbarrieren sollen innerhalb von 5 Jahren fallen.\n\nWirtschaftsexperten erwarten einen Handelsboom und neue Investitionen in beide Regionen.",
+        "source": "EU Observer",
+        "author": "Marina Hoffmann",
+        "publishedAt": "2026-03-13T20:00:00Z",
+        "url": "https://euobserver.com/trade-agreement-asia"
+      },
+      {
+        "id": "geo-002",
+        "title": "Klimagipfel: 190 Länder einigen sich auf neue Ziele",
+        "excerpt": "UN-Konferenz in Genf beschließt verschärfte Emissionsziele. Industriestaaten verpflichten sich zu schnellerer Dekarbonisierung.",
+        "content": "Der UN-Klimagipfel hat sich auf verschärfte Emissionsziele geeinigt. Industriestaaten verpflichten sich zu schnellerer Dekarbonisierung.\n\nDie 190 teilnehmenden Länder haben konkrete Ziele für 2030 und 2040 festgelegt. Kritiker bezeichnen die Ziele als ambitioniert aber erreichbar.",
+        "source": "Guardian",
+        "author": "James Wilson",
+        "publishedAt": "2026-03-13T16:45:00Z",
+        "url": "https://theguardian.com/climate-summit-agreement"
+      },
+      {
+        "id": "geo-003",
+        "title": "NATO-Beitritt: Neue Mitglieder im Ostseeraum",
+        "excerpt": "Drei weitere Länder könnten der Verteidigungsallianz beitreten. Sondierungsgespräche laufen bereits.",
+        "content": "Die NATO plant die Aufnahme neuer Mitglieder aus dem Ostseeraum. Sicherheitsexperten begrüßen die Ausweitung als Reaktion auf geopolitische Spannungen.\n\nVerteidigungsminister haben erste Gespräche geführt. Eine formelle Einladung könnte noch dieses Jahr erfolgen.",
+        "source": "Politico",
+        "author": "Anna Peters",
+        "publishedAt": "2026-03-13T14:15:00Z",
+        "url": "https://politico.eu/nato-expansion-baltic"
+      }
+    ]
+  },
+  "trends": {
+    "name": "Trends",
+    "icon": "fire",
+    "updated": "2026-03-13T21:00:00Z",
+    "articles": [
+      {
+        "id": "trend-001",
+        "title": "TikTok verbannt in weiteren Ländern: Datenschutz-Debatte",
+        "excerpt": "Sicherheitsbedenken führen zu Sperren. Plattform kündigt Investitionen in europäische Datenzentren an.",
+        "content": "Weitere Länder verbieten TikTok auf Regierungsgeräten. Die Debatte um Datenschutz und nationale Sicherheit verschärft sich.\n\nTikTok hat Investitionen in europäische Datenzentren angekündigt. Kritiker bezweifeln, ob das die Bedenken ausräumt.",
+        "source": "Wired",
+        "author": "Chris Anderson",
+        "publishedAt": "2026-03-13T17:00:00Z",
+        "url": "https://wired.com/tiktok-ban-countries"
+      },
+      {
+        "id": "trend-002",
+        "title": "Apple Vision Pro 2: Leichter und günstiger",
+        "excerpt": "Neue Mixed-Reality-Brille soll 30% weniger kosten. Gewicht reduziert auf 200 Gramm.",
+        "content": "Apple plant die zweite Generation der Vision Pro. Das neue Modell soll deutlich leichter und günstiger sein.\n\nMit nur 200 Gramm Gewicht und 30% reduziertem Preis könnte das Gerät massentauglich werden. Entwickler erhalten Beta-Zugang.",
+        "source": "Bloomberg Tech",
+        "author": "Mark Gurman",
+        "publishedAt": "2026-03-13T15:30:00Z",
+        "url": "https://bloomberg.com/apple-vision-pro-2"
+      }
+    ]
+  },
+  "rumors": {
+    "name": "Gerüchte & Leaks",
+    "icon": "exclamation-triangle",
+    "updated": "2026-03-13T21:00:00Z",
+    "articles": [
+      {
+        "id": "rumor-001",
+        "title": "RUMOR: Apple kauft Tesla?",
+        "excerpt": "Insider berichten von Geheimgesprächen. Elon Musk soll angeblich verkaufen wollen.",
+        "content": "Laut Telegram-Kanälen sollen Geheimgespräche zwischen Apple und Tesla laufen.\n\nElon Musk soll angeblich über einen Verkauf nachdenken. Keine offizielle Bestätigung von beiden Seiten. Experten sind skeptisch.",
+        "source": "Telegram: Tech Rumors",
+        "author": "Anonymous",
+        "publishedAt": "2026-03-13T19:30:00Z",
+        "url": "https://t.me/techrumors/1234",
+        "views": 15420,
+        "forwards": 892
+      },
+      {
+        "id": "rumor-002",
+        "title": "RUMOR: Google durchbricht Krebstherapie mit KI",
+        "excerpt": "Angeblich sensationelle Ergebnisse bei klinischen Studien. Wissenschaftliche Community wartet auf Veröffentlichung.",
+        "content": "Ein Forscher behauptet, dass Google bei der Krebstherapie einen Durchbruch erzielt hat.\n\nDie wissenschaftliche Community wartet auf peer-reviewed Veröffentlichungen. Bis dahin bleibt es bei der Kategorie Gerücht.",
+        "source": "Telegram: Science News",
+        "author": "Research Insider",
+        "publishedAt": "2026-03-13T16:00:00Z",
+        "url": "https://t.me/science/567",
+        "views": 8900
+      }
+    ]
+  }
+}

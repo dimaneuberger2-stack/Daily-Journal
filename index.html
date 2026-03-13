@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Journal | KI, Wirtschaft, Geopolitik</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- App Container -->
+    <div class="app">
+        
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <!-- Logo -->
+                <div class="logo">
+                    <i class="fas fa-newspaper"></i>
+                    <h1>Daily Journal</h1>
+                </div>
+                
+                <!-- Controls -->
+                <div class="header-controls">
+                    <!-- Search -->
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="search-input" placeholder="Artikel durchsuchen..." autocomplete="off">
+                    </div>
+                    
+                    <!-- Theme Toggle -->
+                    <button id="theme-toggle" class="btn-icon" title="Dark/Light Mode">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    
+                    <!-- Refresh -->
+                    <button id="refresh-btn" class="btn-icon" title="Aktualisieren">
+                        <i class="fas fa-sync-alt"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Last Updated -->
+            <div class="header-info">
+                <span id="last-updated">Lädt...</span>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main">
+            <!-- Categories Navigation -->
+            <nav class="categories-nav">
+                <button class="nav-btn active" data-category="all">
+                    <i class="fas fa-grid"></i> Alle
+                </button>
+                <button class="nav-btn" data-category="ai-tech">
+                    <i class="fas fa-robot"></i> KI/Tech
+                </button>
+                <button class="nav-btn" data-category="economy">
+                    <i class="fas fa-chart-line"></i> Wirtschaft
+                </button>
+                <button class="nav-btn" data-category="geopolitics">
+                    <i class="fas fa-globe"></i> Geopolitik
+                </button>
+                <button class="nav-btn" data-category="trends">
+                    <i class="fas fa-fire"></i> Trends
+                </button>
+                <button class="nav-btn" data-category="rumors">
+                    <i class="fas fa-exclamation-triangle"></i> Gerüchte
+                </button>
+            </nav>
+
+            <!-- Grid Container -->
+            <div id="articles-grid" class="articles-grid">
+                <!-- Articles will be loaded here -->
+                <div class="loading"><i class="fas fa-spinner fa-spin"></i> Lade Artikel...</div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Article Detail Modal -->
+    <div id="article-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modal-title">Artikel</h2>
+                <button id="close-modal" class="btn-icon">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <img id="article-image" src="" alt="" class="article-image" style="display: none;">
+                <div id="article-meta" class="article-meta"></div>
+                <div id="article-content" class="article-content"></div>
+                <a id="article-link" href="#" target="_blank" class="source-link">
+                    <i class="fas fa-external-link-alt"></i> Quelle öffnen
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
